@@ -1,5 +1,14 @@
 # Changelog
 
+## [3.0.1](https://github.com/nabeken/gorilla-sessions-dynamodb/compare/v3.0.0...v3.0.1) (2026-12-05)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#153](https://github.com/nabeken/gorilla-sessions-dynamodb/issues/153)) ([95b24cb](https://github.com/nabeken/gorilla-sessions-dynamodb/commit/95b24cbf7997d2f07a4099fe8cd1d4eea281b209))
+* **deps:** update aws-sdk-go-v2 monorepo ([#154](https://github.com/nabeken/gorilla-sessions-dynamodb/issues/154)) ([042c2eb](https://github.com/nabeken/gorilla-sessions-dynamodb/commit/042c2ebeddf2042ec01fa0e91eae0d7153f77f00))
+* **deps:** update module github.com/nabeken/aws-go-dynamodb/v2 to v2.1.6 ([#151](https://github.com/nabeken/gorilla-sessions-dynamodb/issues/151)) ([6e439c2](https://github.com/nabeken/gorilla-sessions-dynamodb/commit/6e439c210854b03e88d4ca2bd502fef489d84779))
+
 ## [3.0.0](https://github.com/nabeken/gorilla-sessions-dynamodb/compare/v2.0.1...v3.0.0) (2026-11-24)
 
 
