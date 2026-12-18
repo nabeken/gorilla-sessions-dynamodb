@@ -1,5 +1,18 @@
 # Changelog
 
+## [3.0.1](https://github.com/nabeken/gorilla-sessions-dynamodb/compare/v3.0.0...v3.0.1) (2026-12-18)
+
+
+### Bug Fixes
+
+* **deps:** update aws-sdk-go-v2 monorepo ([#153](https://github.com/nabeken/gorilla-sessions-dynamodb/issues/153)) ([95b24cb](https://github.com/nabeken/gorilla-sessions-dynamodb/commit/95b24cbf7997d2f07a4099fe8cd1d4eea281b209))
+* **deps:** update aws-sdk-go-v2 monorepo ([#154](https://github.com/nabeken/gorilla-sessions-dynamodb/issues/154)) ([042c2eb](https://github.com/nabeken/gorilla-sessions-dynamodb/commit/042c2ebeddf2042ec01fa0e91eae0d7153f77f00))
+* **deps:** update aws-sdk-go-v2 monorepo ([#157](https://github.com/nabeken/gorilla-sessions-dynamodb/issues/157)) ([42303d2](https://github.com/nabeken/gorilla-sessions-dynamodb/commit/42303d22403fde1350652b3d3c2c2789bafef1be))
+* **deps:** update github-actions ([#155](https://github.com/nabeken/gorilla-sessions-dynamodb/issues/155)) ([e483b07](https://github.com/nabeken/gorilla-sessions-dynamodb/commit/e483b07667785da87806f8f4c6e10f3a0eee2c34))
+* **deps:** update go to v1.27.5 ([#156](https://github.com/nabeken/gorilla-sessions-dynamodb/issues/156)) ([f581750](https://github.com/nabeken/gorilla-sessions-dynamodb/commit/f58175019e634ea518c7f70c9e7932f4e20c48b0))
+* **deps:** update googleapis/release-please-action digest to 551209b ([#158](https://github.com/nabeken/gorilla-sessions-dynamodb/issues/158)) ([7f8d301](https://github.com/nabeken/gorilla-sessions-dynamodb/commit/7f8d30137d1caf0e751e0805eb1aaf3d198728fe))
+* **deps:** update module github.com/nabeken/aws-go-dynamodb/v2 to v2.1.6 ([#151](https://github.com/nabeken/gorilla-sessions-dynamodb/issues/151)) ([6e439c2](https://github.com/nabeken/gorilla-sessions-dynamodb/commit/6e439c210854b03e88d4ca2bd502fef489d84779))
+
 ## [3.0.0](https://github.com/nabeken/gorilla-sessions-dynamodb/compare/v2.0.1...v3.0.0) (2026-11-24)
 
 
